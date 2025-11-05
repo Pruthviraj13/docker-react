@@ -1,0 +1,10 @@
+docker-compose up --build
+ docker-compose up
+  docker run -p 3000:3000 -v /app/node_modules -v ${PWD}:/app -e WATCHPACK_POLLING=true frontend-app
+   docker build -t frontend-app -f .\Dockerfile.dev .
+
+
+
+   multi step docker because of we need 2 base images
+   build phase 
+   run phase
